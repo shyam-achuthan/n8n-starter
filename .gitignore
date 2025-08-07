@@ -1,0 +1,27 @@
+# Environment files
+.env
+
+# Data directories (uncomment if you don't want to track data)
+# data/
+
+# Docker-related files
+.docker/
+
+# Logs
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+*.backup
+*.tar.gz
